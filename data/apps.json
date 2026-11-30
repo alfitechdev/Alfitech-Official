@@ -1,1 +1,21 @@
 
+{
+  "apps": [
+    {
+      "id": "devora-001",
+      "name": "DEVORA",
+      "description": "DEVORA adalah Android Code Editor yang dirancang untuk membantu pengguna mengedit, mengelola, dan mengembangkan proyek kode langsung dari perangkat Android. Mendukung pengelolaan proyek dan pengeditan berbagai file kode dalam satu aplikasi.",
+      "category": "Development",
+      "version": "1.0",
+      "icon": "assets/apps/icons/devora.png",
+      "featured": true,
+      "screenshots": [
+        "assets/apps/screenshots/devora-1.png",
+        "assets/apps/screenshots/devora-2.png",
+        "assets/apps/screenshots/devora-3.png"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/ft0sh3n7rjch87x/Devora.apk/file?dkey=y4mr8ogvevn&r=1769"
+    }
+  ]
+}
+
